@@ -8,12 +8,10 @@
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         body { background-color: #f4f6f9; color: #222; line-height: 1.6; }
         header { background: linear-gradient(135deg, #0f172a, #1e293b); color: #fff; padding: 18px 5%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; box-shadow: 0 4px 12px rgba(0,0,0,0.15); position: sticky; top: 0; z-index: 1000; }
-        .brand { display: flex; align-items: center; gap: 15px; }
-        .brand img { width: 65px; height: 65px; object-fit: cover; border-radius: 10px; border: 2px solid #d4af37; background: #fff; }
         .brand-text h1 { font-size: 1.35rem; color: #d4af37; letter-spacing: 0.5px; }
         .brand-text p { font-size: 0.85rem; color: #cbd5e1; }
         .cta-btn { background-color: #25d366; color: #fff; text-decoration: none; padding: 10px 20px; border-radius: 50px; font-weight: bold; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px; }
-        .hero { background: linear-gradient(rgba(15, 23, 42, 0.82), rgba(15, 23, 42, 0.82)), url('IMG-20261023-WA0152.jpg') center/cover no-repeat; color: #fff; text-align: center; padding: 65px 20px; }
+        .hero { background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.85)), url('image_b385d066.jpg') center/cover no-repeat; color: #fff; text-align: center; padding: 75px 20px; }
         .hero h2 { font-size: 2.1rem; margin-bottom: 15px; color: #f8fafc; }
         .hero p { max-width: 700px; margin: 0 auto 25px; font-size: 1.05rem; color: #e2e8f0; }
         .hero-badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 20px; }
@@ -21,17 +19,11 @@
         .section-title { text-align: center; padding: 45px 20px 25px; }
         .section-title h2 { font-size: 1.85rem; color: #0f172a; margin-bottom: 8px; }
         .section-title .line { width: 70px; height: 4px; background: #d4af37; margin: 0 auto; border-radius: 2px; }
-        .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0 15px 30px; }
-        .filter-btn { background: #fff; border: 1px solid #cbd5e1; padding: 8px 18px; border-radius: 25px; cursor: pointer; font-weight: 600; color: #334155; }
-        .filter-btn.active, .filter-btn:hover { background: #0f172a; color: #d4af37; border-color: #0f172a; }
-        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 25px; padding: 0 5% 60px; max-width: 1300px; margin: 0 auto; }
-        .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,0.08); border: 1px solid #e2e8f0; }
-        .img-box { width: 100%; height: 280px; overflow: hidden; position: relative; background: #e2e8f0; }
-        .img-box img { width: 100%; height: 112%; object-fit: cover; object-position: top center; display: block; }
-        .card-body { padding: 18px; }
-        .card-tag { font-size: 0.75rem; text-transform: uppercase; color: #b45309; font-weight: bold; }
-        .card-body h3 { font-size: 1.15rem; color: #0f172a; margin: 5px 0 8px; }
-        .card-body p { font-size: 0.9rem; color: #64748b; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 0 5% 60px; max-width: 1200px; margin: 0 auto; }
+        .card { background: #fff; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 18px rgba(0,0,0,0.08); border: 1px solid #e2e8f0; padding: 22px; }
+        .card h3 { font-size: 1.2rem; color: #0f172a; margin-bottom: 8px; }
+        .card p { font-size: 0.92rem; color: #64748b; margin-bottom: 14px; }
+        .wa-link { color: #16a34a; font-weight: bold; text-decoration: none; font-size: 0.9rem; }
         .contact-section { background: #0f172a; color: #fff; padding: 50px 5%; text-align: center; }
         .contact-section h2 { color: #d4af37; margin-bottom: 12px; }
         .contact-info { max-width: 600px; margin: 0 auto 25px; color: #cbd5e1; }
@@ -42,12 +34,9 @@
 <body>
 
     <header>
-        <div class="brand">
-            <img src="image_14a9f40f.jpg" alt="MK Aluminium Logo">
-            <div class="brand-text">
-                <h1>MK ALUMINIUM WORKSHOP</h1>
-                <p>Khurram Shahzad Commercial SPC • Muscat, Oman</p>
-            </div>
+        <div class="brand-text">
+            <h1>MK ALUMINIUM WORKSHOP</h1>
+            <p>Khurram Shahzad Commercial SPC • Muscat, Oman</p>
         </div>
         <a href="https://wa.me" class="cta-btn" target="_blank">📱 WhatsApp: +968 7194 7397</a>
     </header>
@@ -65,125 +54,40 @@
     </section>
 
     <div class="section-title">
-        <h2>Our Completed Projects & Designs</h2>
+        <h2>Our Services & Specialties</h2>
         <div class="line"></div>
     </div>
 
-    <div class="filters">
-        <button class="filter-btn active" onclick="filterItems('all')">All Works (12)</button>
-        <button class="filter-btn" onclick="filterItems('doors')">Doors</button>
-        <button class="filter-btn" onclick="filterItems('windows')">Windows</button>
-        <button class="filter-btn" onclick="filterItems('curtain')">Curtain Wall</button>
-        <button class="filter-btn" onclick="filterItems('outdoor')">Majlis, Pergola & Stairs</button>
-    </div>
-
-    <div class="gallery" id="gallery">
-        <div class="card" data-category="doors">
-            <div class="img-box"><img src="IMG-20250415-WA0026.jpg" alt="Pivot Cladding Door"></div>
-            <div class="card-body">
-                <span class="card-tag">Luxury Main Entrance</span>
-                <h3>Pivot Cladding Door (Saudi Sheet)</h3>
-                <p>Premium quality Saudi cladding sheet pivot entrance door with luxury wood & black glass finish.</p>
-            </div>
+    <div class="services-grid">
+        <div class="card">
+            <h3>Building Glass & Curtain Walls</h3>
+            <p>Full-height structural glass building facades, pressure plate systems, and commercial aluminum entrances.</p>
+            <a href="https://wa.me" class="wa-link" target="_blank">Get Price on WhatsApp →</a>
         </div>
-
-        <div class="card" data-category="doors">
-            <div class="img-box"><img src="IMG_20250422_161035.jpg" alt="Cast Aluminum Door"></div>
-            <div class="card-body">
-                <span class="card-tag">Cast Aluminium</span>
-                <h3>Cast Aluminum Door</h3>
-                <p>Heavy-duty rust-free cast aluminium main entrance door with modern black & slatted design.</p>
-            </div>
+        <div class="card">
+            <h3>uPVC Windows & Sliding Doors</h3>
+            <p>Soundproof and heat-insulated white & black uPVC windows with genuine Turkish hardware and double glass.</p>
+            <a href="https://wa.me" class="wa-link" target="_blank">Get Price on WhatsApp →</a>
         </div>
-
-        <div class="card" data-category="curtain">
-            <div class="img-box"><img src="IMG_20250312_135547.jpg" alt="Curtain Wall Pressure Plate"></div>
-            <div class="card-body">
-                <span class="card-tag">Commercial Facade</span>
-                <h3>Curtain Wall Pressure Plate</h3>
-                <p>High-strength pressure plate curtain wall system with weatherproof silicone sealing.</p>
-            </div>
+        <div class="card">
+            <h3>Pivot Cladding & Cast Aluminum Doors</h3>
+            <p>Luxury Saudi cladding sheet pivot doors and rust-free solid cast aluminum main entrance doors.</p>
+            <a href="https://wa.me" class="wa-link" target="_blank">Get Price on WhatsApp →</a>
         </div>
-
-        <div class="card" data-category="curtain">
-            <div class="img-box"><img src="IMG-20261023-WA0152.jpg" alt="Curtain Wall"></div>
-            <div class="card-body">
-                <span class="card-tag">Facade & Glass</span>
-                <h3>Curtain Wall</h3>
-                <p>Modern reflective glass facade with top-hung ventilation window designed for villas.</p>
-            </div>
+        <div class="card">
+            <h3>Glass Stair Railings & Partitions</h3>
+            <p>Frameless heavy tempered glass staircase railings, balcony balustrades, and slim office partitions.</p>
+            <a href="https://wa.me" class="wa-link" target="_blank">Get Price on WhatsApp →</a>
         </div>
-
-        <div class="card" data-category="curtain">
-            <div class="img-box"><img src="IMG-20261209-WA0107.jpg" alt="Corner Glass Curtain Wall"></div>
-            <div class="card-body">
-                <span class="card-tag">Facade & Glass</span>
-                <h3>Corner Glass Curtain Wall</h3>
-                <p>Floor-to-ceiling panoramic corner glass wall with sleek structural glazing.</p>
-            </div>
+        <div class="card">
+            <h3>Aluminum Pergolas & Outdoor Majlis</h3>
+            <p>Modern architectural aluminum car parking shades, outdoor pergolas, and insulated glass majlis.</p>
+            <a href="https://wa.me" class="wa-link" target="_blank">Get Price on WhatsApp →</a>
         </div>
-
-        <div class="card" data-category="windows">
-            <div class="img-box"><img src="IMG_20250317_154829.jpg" alt="Aluminum Window"></div>
-            <div class="card-body">
-                <span class="card-tag">Aluminium Systems</span>
-                <h3>Aluminum Casement Window</h3>
-                <p>Modern matte black aluminium window frame with double glazing and clean architectural lines.</p>
-            </div>
-        </div>
-
-        <div class="card" data-category="windows">
-            <div class="img-box"><img src="1797100399126.jpg" alt="Aluminum Sliding Window"></div>
-            <div class="card-body">
-                <span class="card-tag">Aluminium Systems</span>
-                <h3>Aluminum Sliding Window & Door</h3>
-                <p>Heavy-duty powder-coated aluminium sliding system with smooth rollers and double glass.</p>
-            </div>
-        </div>
-
-        <div class="card" data-category="windows">
-            <div class="img-box"><img src="IMG-20261226-WA0170.jpg" alt="uPVC White Villa Windows"></div>
-            <div class="card-body">
-                <span class="card-tag">uPVC Systems</span>
-                <h3>uPVC White Villa Windows</h3>
-                <p>Weather-resistant white uPVC multi-chamber window frames built for Oman's climate.</p>
-            </div>
-        </div>
-
-        <div class="card" data-category="outdoor">
-            <div class="img-box"><img src="IMG-20261013-WA0004.jpg" alt="Aluminum Pergola"></div>
-            <div class="card-body">
-                <span class="card-tag">Shades & Pergolas</span>
-                <h3>Modern Aluminum Pergola / Car Shade</h3>
-                <p>Architectural aluminium pergola with wood-finish ceiling panels and LED spotlights.</p>
-            </div>
-        </div>
-
-        <div class="card" data-category="outdoor">
-            <div class="img-box"><img src="IMG-20261023-WA0151.jpg" alt="Aluminum Majlis & Roof Panels"></div>
-            <div class="card-body">
-                <span class="card-tag">Outdoor Living</span>
-                <h3>Aluminum Majlis & Cast Roof Panels</h3>
-                <p>Custom-built outdoor glass majlis with insulated cast aluminium roof panels.</p>
-            </div>
-        </div>
-
-        <div class="card" data-category="outdoor">
-            <div class="img-box"><img src="IMG-20261120-WA0255.jpg" alt="Glass Stair Railing"></div>
-            <div class="card-body">
-                <span class="card-tag">Interior & Glass</span>
-                <h3>Tempered Glass Stair Railing</h3>
-                <p>Frameless heavy tempered glass staircase railing with sleek stainless steel fittings.</p>
-            </div>
-        </div>
-
-        <div class="card" data-category="doors">
-            <div class="img-box"><img src="IMG-20261226-WA0122.jpg" alt="Sliding Glass & Aluminum Enclosure"></div>
-            <div class="card-body">
-                <span class="card-tag">Aluminium & Glass Systems</span>
-                <h3>Modern Sliding Glass & Aluminum Door</h3>
-                <p>Heavy-duty black aluminium sliding enclosure with wood-finish ceiling and clear glass.</p>
-            </div>
+        <div class="card">
+            <h3>Modern Aluminum Kitchens</h3>
+            <p>Waterproof, termite-proof, and heat-resistant custom modern aluminum kitchen cabinets.</p>
+            <a href="https://wa.me" class="wa-link" target="_blank">Get Price on WhatsApp →</a>
         </div>
     </div>
 
@@ -203,20 +107,5 @@
         &copy; 2026 MK Aluminium Workshop - Khurram Shahzad Commercial SPC. All Rights Reserved.
     </footer>
 
-    <script>
-        function filterItems(category) {
-            const cards = document.querySelectorAll('.card');
-            const buttons = document.querySelectorAll('.filter-btn');
-            buttons.forEach(btn => btn.classList.remove('active'));
-            event.target.classList.add('active');
-            cards.forEach(card => {
-                if (category === 'all' || card.getAttribute('data-category') === category) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        }
-    </script>
 </body>
 </html>
